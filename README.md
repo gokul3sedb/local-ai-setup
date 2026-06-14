@@ -1,6 +1,7 @@
 # Local AI Setup — Ollama + Open WebUI
 
-Run a free, private ChatGPT alternative on your laptop in 15 minutes.
+Run a free, private ChatGPT or Claude 
+alternative on your laptop in 15 minutes.
 
 **Ollama** runs the AI model locally on your machine.  
 **Open WebUI** gives you a ChatGPT-identical browser interface on top of it.
